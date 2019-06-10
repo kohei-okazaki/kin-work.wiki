@@ -11,8 +11,8 @@ Eclipseを起動して「ヘルプ」－「新規ソフトウェアのインス�
 
 kin-dbプロジェクトのプロパティで「Javaコンパイラー」－「注釈処理」を選択し、以下のように設定  
 |#|作業手順|
-|:----:|----|
-|プロジェクト固有の設定を可能にする|チェックを入れる|
-|注釈処理を使用可能にする|チェックを入れる|
-|生成されるソース・ディレクトリ|.apt_generated|
-|Generatedtest source directory|.apt_generated_tests|
+|:----:|----|  
+|プロジェクト固有の設定を可能にする|チェックを入れる|  
+|注釈処理を使用可能にする|チェックを入れる|  
+|生成されるソース・ディレクトリ|.apt_generated|  
+|Generatedtest source directory|.apt_generated_tests|  
