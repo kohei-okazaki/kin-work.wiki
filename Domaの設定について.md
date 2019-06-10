@@ -7,7 +7,7 @@ src/main/resourcesの「除外:**」を削除
 
 ## Eclipse プラグイン Doma Tools のインストール  
 Eclipseを起動して「ヘルプ」－「新規ソフトウェアのインストール」を選択  
-「インストール」ダイアログが表示されるので、「作業対象」に以下のURLを入力して「追加」ボタンを押下  > `http://dl.bintray.com/domaframework/eclipse/`  
+「インストール」ダイアログが表示されるので、「作業対象」に以下のURLを入力して「追加」ボタンを押下   `http://dl.bintray.com/domaframework/eclipse/`  
 
 kin-dbプロジェクトのプロパティで「Javaコンパイラー」－「注釈処理」を選択し、以下のように設定  
 |#|作業手順|
