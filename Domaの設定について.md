@@ -1,11 +1,11 @@
 
 
-## ビルドパスを修正してSQLファイルを含める  
+### ビルドパスを修正してSQLファイルを含める  
 XXX.sqlを参照できるようにする  
 kin-dbのJavaビルドパスの  
 src/main/resourcesの「除外:**」を削除  
 
-## Eclipse プラグイン Doma Tools のインストール  
+### Eclipse プラグイン Doma Tools のインストール  
 Eclipseを起動して`ヘルプ`-`新規ソフトウェアのインストール`を選択  
 「インストール」ダイアログが表示されるので、「作業対象」に以下のURLを入力して「追加」ボタンを押下  
 `http://dl.bintray.com/domaframework/eclipse/`  
@@ -20,6 +20,6 @@ kin-dbプロジェクトのプロパティで`Javaコンパイラー`-`注釈処
 |Generatedtest source directory|.apt_generated_tests|
 
 
-## DaoのDIに失敗する場合  
+### DaoのDIに失敗する場合  
 kin-db-プロジェクト-プロパティ-Javaのコンパイラ-注釈処理  
 プロジェクト固有の設定を可能にする　チェック  
