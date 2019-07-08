@@ -18,3 +18,8 @@ kin-dbプロジェクトのプロパティで`Javaコンパイラー`-`注釈処
 |注釈処理を使用可能にする|チェックを入れる|
 |生成されるソース・ディレクトリ|.apt_generated|
 |Generatedtest source directory|.apt_generated_tests|
+
+
+## DaoのDIに失敗する場合  
+kin-db-プロジェクト-プロパティ-Javaのコンパイラ-注釈処理  
+プロジェクト固有の設定を可能にする　チェック  
