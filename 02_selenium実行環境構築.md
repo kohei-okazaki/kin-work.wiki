@@ -5,5 +5,6 @@
 以下のURLからWebDriver.exeをダウンロード  
 `http://www.seleniumhq.org/download/`  
 
-
-***
+## seleniumをインストール  
+Anaconda promptで以下のコマンドを実行  
+`pip install selenium`  
