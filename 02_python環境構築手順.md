@@ -1,4 +1,4 @@
-＃python環境構築手順
+# python環境構築手順
 ## 01_Anacondaをインストール
 https://www.anaconda.com/download/#windows
 
