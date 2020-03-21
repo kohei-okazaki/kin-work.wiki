@@ -8,6 +8,11 @@ https://www.anaconda.com/download/#windows
 
 
 ## その他  
+後述のコマンドはコマンドプロンプトではなく、  
+Anaconda Promptで行う。
+### Anaconda Promptの開き方  
+ウィンドウズキーを押して「Anaconda Prompt」と入力  
+
 ### 本体のアップデート  
 `conda update conda`  
 ### パッケージ一式のアップデート  
