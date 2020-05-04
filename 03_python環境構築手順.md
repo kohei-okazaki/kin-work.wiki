@@ -19,3 +19,7 @@ Windowsキーを押して「Anaconda Prompt」と入力
 `conda update --all`
 ### Pythonのバージョンのアップデート  
 `conda update python`
+### Anacondaのアンインストール手順  
+`conda install anaconda-clean`  
+`anaconda-clean --yes`  
+Pythonは残ったままなので、[コントロールパネル]の[プログラムのアンインストール]から[Python 3.x.x（Anaconda 3.x.x）]のアンインストールを実行。  
