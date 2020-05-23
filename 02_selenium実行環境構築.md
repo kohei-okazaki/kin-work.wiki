@@ -6,7 +6,7 @@
 
 ## 01_Chrome Webdriverをダウンロード  
 以下のURLからWebDriver.exeをダウンロード  
-`http://www.seleniumhq.org/download/`  
+[WebDriverのDLパス](https://sites.google.com/a/chromium.org/chromedriver/downloads)  
 
 ## 02_seleniumをインストール  
 Anaconda promptで以下のコマンドを実行  
